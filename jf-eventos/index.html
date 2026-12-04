@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>JF | Espaço para eventos</title>
+<style>
+:root{--accent:#563548;--muted:#f3ebee;--paper:#faf8f3;color:#27251f;background:var(--paper);font:16px/1.5 system-ui,sans-serif}*{box-sizing:border-box}body{margin:0}
+.wrap{width:min(100% - 2.25rem,70rem);margin:auto}header{border-bottom:1px solid #dfd9cc}header .wrap{padding:.7rem 0;display:flex;gap:.5rem 1rem;align-items:center;justify-content:space-between;flex-wrap:wrap}header span{color:#56524a;font-size:.82rem}
+main{padding:clamp(1rem,4vw,3.5rem) 0 3rem}.hero{display:grid;grid-template-columns:1fr 1fr;background:var(--muted);border-radius:1rem;overflow:hidden}.hero>div{display:grid;align-content:center;padding:clamp(1.2rem,4vw,3.1rem)}figure{margin:0;position:relative;min-height:18rem}
+figure img{display:block;width:100%;height:100%;object-fit:cover;position:absolute}figcaption{position:absolute;right:.75rem;bottom:.75rem;background:#171713;color:white;font-size:.75rem;padding:.2rem .5rem;border-radius:.2rem}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.07;margin:.3rem 0 .85rem}h1{font-size:clamp(2.1rem,5vw,4.6rem);letter-spacing:-.045em}h2{font-size:clamp(1.7rem,3.6vw,2.7rem)}p{margin:.2rem 0 .65rem}.location{color:var(--accent);font-weight:700}.button{display:inline-flex;width:fit-content;align-items:center;padding:.65rem 1rem;min-height:44px;margin:.45rem 0 0;border:0;border-radius:.4rem;background:var(--accent);color:white;font:inherit;font-weight:650;text-decoration:none;cursor:pointer}
+.request{margin:2rem 0 0;display:grid;grid-template-columns:1fr 1.4fr;gap:1.1rem 2rem;padding:clamp(1rem,4vw,2rem);border:1px solid #dfd9cc;border-radius:1rem;background:white}.inputs{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}.wide{grid-column:1/-1}label{display:grid;gap:.26rem;font-weight:650;font-size:.92rem}input,select{font:inherit;color:inherit;width:100%;min-height:44px;padding:.5rem;border:1px solid #777468;border-radius:.35rem;background:white} :focus-visible{outline:3px solid var(--accent);outline-offset:3px}pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;background:var(--muted);padding:.75rem;border-radius:.35rem;font:inherit}.note{font-size:.88rem;color:#56524a;margin-top:.65rem}footer{color:#56524a;padding:0 0 1.25rem;font-size:.85rem}@media(max-width:680px){.hero,.request{grid-template-columns:1fr}.request{margin-top:1rem}figure{min-height:14rem}}
+.details{margin:1.5rem 0}.details h2{margin-bottom:.65rem}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}.card{margin:0;padding:1rem;border:1px solid #dfd9cc;background:white;border-radius:.65rem}.card strong{display:block;margin-bottom:.3rem}.gallery .card{padding:0;overflow:hidden}.gallery img{display:block;width:100%;height:clamp(9rem,16vw,14rem);object-fit:cover}.gallery .card span{display:block;padding:.75rem;font-weight:650}.share-status{min-height:1.5em}.actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}@media(max-width:680px){.cards{grid-template-columns:1fr}.gallery img{height:12rem}}</style>
+<meta name="description" content="Consulte o que está incluso, a capacidade e como marcar uma visita.">
+<meta property="og:title" content="JF | Espaço para eventos">
+<meta property="og:description" content="Consulte o que está incluso, a capacidade e como marcar uma visita.">
+<meta property="og:type" content="website">
+</head>
+<body>
+<header><div class="wrap"><strong>JF</strong><span>Prévia para apresentação</span></div></header>
+<main class="wrap">
+<section class="hero"><div><p class="location">Lorena Park, Goiânia</p><h1>Conheça a JF antes de marcar a visita.</h1><p>Confira o que conversar com a equipe sobre estrutura, capacidade e visita no Lorena Park.</p><a class="button" href="#orcamento">Planejar uma visita</a></div>
+<figure><img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1100&amp;auto=format&amp;fit=crop&amp;q=80" alt="Salão montado para uma festa, imagem ilustrativa"><figcaption>Imagem ilustrativa</figcaption></figure></section>
+<section class="details" aria-labelledby="details"><h2 id="details">Antes de reservar</h2><div class="cards"><p class="card"><strong>O que está incluso?</strong>Consulte a equipe sobre o uso do salão, cozinha e piscina e o que entra na locação.</p><p class="card"><strong>Quantos convidados cabem?</strong>A equipe confirma a capacidade para o formato e a montagem do seu evento.</p><p class="card"><strong>Como visitar?</strong>Informe o tipo do evento, a data desejada e o número de convidados para combinar um horário com a equipe.</p></div></section>
+<section class="request" id="orcamento"><div><p class="location">Planeje sua comemoração</p><h2>Planeje sua visita</h2><p>Preencha os detalhes e veja como a mensagem chegaria à equipe.</p></div>
+<form id="event-form"><div class="inputs"><label class="wide">Tipo de evento<select name="type" required><option value="">Selecione</option><option>Casamento</option><option>Aniversário</option><option>Outra comemoração</option></select></label><label>Data<input type="date" name="date" required></label><label>Convidados<input name="guests" type="number" min="1" inputmode="numeric" required></label></div>
+<button class="button" type="submit">Ver mensagem de orçamento</button><p class="note">Simulação local. Nenhuma mensagem será enviada.</p>
+<div id="sample" hidden><pre id="sample-text" tabindex="-1"></pre></div></form></section>
+</main>
+<footer class="wrap">Prévia de apresentação · Imagens ilustrativas</footer>
+<script>
+const form = document.getElementById('event-form');
+const preview = document.getElementById('sample');
+const output = document.getElementById('sample-text');
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  const fields = new FormData(form);
+  const [year, month, day] = fields.get('date').split('-');
+  output.textContent = [
+    'Olá! Gostaria de agendar uma visita à JF e consultar a disponibilidade para meu evento.',
+    'Evento: ' + fields.get('type'),
+    'Data: ' + [day, month, year].join('/'),
+    'Convidados: ' + fields.get('guests')
+  ].join('\n');
+  preview.hidden = false;
+  output.focus();
+});
+</script>
+</body>
+</html>
