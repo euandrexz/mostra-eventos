@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Central de demonstrações | MCR Systems</title>
+<style>
+:root { color-scheme: dark; background: #1b1917; color: #faf2e5; font: 16px/1.5 system-ui,sans-serif; }
+* { box-sizing: border-box; } body { margin: 0; }
+main, header, footer { width: min(68rem,100% - 2.25rem); margin-inline: auto; }
+header { padding: 1.35rem 0; border-bottom: 1px solid #54483b; letter-spacing: .09em; font-size: .82rem; font-weight: 720; color: #ead3a7; }
+main { padding: clamp(2rem,6vw,5rem) 0 2rem; }
+h1, h2, p { margin: 0; } h1, h2 { font-family: Georgia,serif; }
+h1 { font-size: clamp(2.45rem,7vw,5rem); line-height: .99; letter-spacing: -.035em; }
+.intro { margin-top: 1rem; max-width: 45ch; color: #d8cabb; }
+.demos { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; margin-top: 2rem; }
+.demo { color: inherit; display: block; background: #26211d; border: 1px solid #54483b; border-radius: 13px; text-decoration: none; overflow: hidden; }
+.demo:hover { background: #322a23; }
+.demo img { display: block; width: 100%; height: clamp(10rem,22vw,17rem); object-fit: cover; }
+.demo div { padding: 1rem 1.2rem 1.25rem; }
+.demo h2 { font-size: 1.65rem; line-height: 1.1; margin: .3rem 0 .45rem; }
+.demo p { color: #e0d1c1; }
+.product { color: #ebcb91; font-size: .8rem; font-weight: 700; }
+footer { padding: 0 0 2rem; }
+footer a { min-height: 44px; display: inline-flex; align-items: center; color: #ead3a7; text-underline-offset: .23em; }
+:focus-visible { outline: 3px solid #f2cc8b; outline-offset: 4px; }
+@media (max-width: 580px) { .demos { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>MCR SYSTEMS</header>
+<main>
+<h1>Central de demonstrações</h1>
+<p class="intro">Experimente os sistemas com dados fictícios e acompanhe um pedido do começo ao fim.</p>
+<div class="demos">
+  <a class="demo" href="../demo/rei-davi/">
+    <img src="../demo/mcr/print.webp" alt="" width="960" height="640">
+    <div><span class="product">MCR Print</span><h2>Rei Davi Gráfica</h2><p>Cadastro de pedidos, aprovação de arte, produção e caixa.</p></div>
+  </a>
+  <a class="demo" href="../demo/lanche-baba/">
+    <img src="../demo/mcr/food.webp" alt="" width="960" height="640">
+    <div><span class="product">MCR Food</span><h2>Lanche do Bàbà</h2><p>Cardápio, atendimento, cozinha, delivery e gestão.</p></div>
+  </a>
+</div>
+</main>
+<footer><a href="../demo/">Abrir demo Casa Âmbar</a></footer>
+</body>
+</html>
