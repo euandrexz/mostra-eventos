@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Casa Âmbar | Celebrações e eventos</title>
+<meta name="description" content="Explore os ambientes, veja inspirações e simule um pedido de orçamento para seu evento.">
+<meta property="og:title" content="Casa Âmbar | Celebrações e eventos">
+<meta property="og:description" content="Veja como funciona uma página para apresentar eventos e receber pedidos de orçamento.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#201a15">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#262019;--muted:#665b4e;--paper:#faf6ee;--panel:#eee5d6;--line:#d9cdbb;--accent:#753b27;--dark:#201a15;--warm:#f1d0b4;--max:70rem;--serif:"Instrument Serif",Georgia,serif;--sans:"DM Sans",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.55 var(--sans)}h1,h2,h3,p,figure{margin:0}img{display:block;width:100%}a,button{font:inherit}a{color:inherit}button{cursor:pointer}button:disabled{cursor:default}section[id]{scroll-margin-top:1.25rem}.wrap{width:min(var(--max),100% - 3rem);margin-inline:auto}.skip{position:absolute;left:.6rem;top:.6rem;z-index:4;background:#fff;color:#201a15;padding:.65rem;transform:translateY(-200%)}.skip:focus{transform:none}:focus-visible{outline:3px solid #9b552f;outline-offset:4px}
+header{background:var(--dark);color:var(--paper);border-bottom:1px solid #46362b}.header{min-height:4.85rem;display:flex;justify-content:space-between;align-items:center;gap:1rem}.brand{color:inherit;font:2.1rem/1 var(--serif);white-space:nowrap;text-decoration:none}.brand i{font-weight:400;color:var(--warm)}nav{display:flex;gap:clamp(.8rem,3vw,2.2rem);align-items:center}nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-size:.9rem}nav a:hover{text-decoration:underline}
+.hero{min-height:36rem;background:#3a2c23;position:relative;isolation:isolate;display:grid;align-items:end;color:#fff8eb}.hero img,.hero::after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}.hero::after{content:"";z-index:-1;background:linear-gradient(90deg,#201710ee 0%,#201710aa 40%,transparent 80%),linear-gradient(0deg,#2017109e,transparent 60%)}.hero .wrap{padding-block:clamp(4rem,11vw,8.1rem) 3.7rem}.label{font-weight:700;font-size:.79rem;text-transform:uppercase;letter-spacing:.13em}.hero .label{color:var(--warm)}h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:.99;letter-spacing:-.02em}h1{font-size:clamp(3.4rem,9vw,7.65rem);max-width:11ch;margin:.75rem 0 1.15rem}h1 em,h2 em{font-weight:400}h2{font-size:clamp(2.7rem,6vw,4.9rem);margin:.38rem 0 .7rem}h3{font-size:clamp(1.95rem,3vw,2.6rem)}.hero p:not(.label){max-width:32rem;color:#fff8eb}.actions{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center}.hero .actions{margin-top:1.45rem}.button{display:inline-flex;justify-content:center;align-items:center;min-height:46px;padding:.6rem 1rem;border:1px solid transparent;border-radius:.35rem;font-weight:700;text-decoration:none;background:var(--accent);color:white;transition:background .18s ease}.button:hover{background:#5e2f1f}.hero .button{background:#f5ddc4;color:#2d2018}.hero .button:hover{background:#fff1df}.button.ghost{color:inherit;background:none;border-color:currentColor}.button.ghost:hover{background:#ffffff18}
+.strip{border-bottom:1px solid var(--line);padding:.85rem 0;color:var(--muted);font-size:.9rem}.strip .wrap{display:flex;justify-content:space-between;gap:1rem}.section{padding:clamp(2.8rem,7vw,6rem) 0}.heading{display:flex;justify-content:space-between;align-items:end;gap:1.25rem;margin-bottom:1.45rem}.heading p:not(.label){max-width:28rem;color:var(--muted)}.label.ink{color:var(--accent)}.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}.filter{min-height:44px;padding:.45rem .78rem;background:transparent;border:1px solid #ab9c89;border-radius:.35rem;color:var(--ink);font-weight:600}.filter[aria-pressed="true"]{color:#fff;background:var(--accent);border-color:var(--accent)}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.card{border:1px solid var(--line);background:#fffaf1;border-radius:.45rem;overflow:hidden}.card img{aspect-ratio:1.35;object-fit:cover;background:var(--panel)}.card .caption{padding:1rem}.caption p{color:var(--muted);margin-top:.4rem}.caption .label{color:var(--accent);margin:0 0 .5rem}.textlink{min-height:44px;display:inline-flex;align-items:center;color:var(--accent);font-weight:700}
+.steps{background:var(--panel);border-block:1px solid var(--line)}.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.step{border-top:1px solid #a5927b;padding-top:1rem}.step p{color:var(--muted);margin-top:.55rem}.quote{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(1.5rem,5vw,4rem);align-items:start}.quote .intro p:not(.label){color:var(--muted);max-width:28rem}.form-card{background:white;border:1px solid var(--line);padding:clamp(1rem,3vw,1.75rem);border-radius:.55rem}.fields{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}.full{grid-column:1/-1}label{display:grid;gap:.3rem;font-weight:700;font-size:.92rem}input,select{min-height:46px;min-width:0;width:100%;border:1px solid #928373;border-radius:.35rem;padding:.55rem;background:#fff;color:var(--ink);font:1rem var(--sans)}.form-card .actions{margin-top:.95rem}.note{font-size:.89rem;color:var(--muted);margin-top:.65rem}.preview{margin-top:1rem;background:#f0ebe1;border-radius:.35rem;padding:.9rem}.preview p{white-space:pre-wrap;overflow-wrap:anywhere}.preview strong{display:block;margin-bottom:.45rem}.preview .button{font-size:.87rem}.copy-status{min-height:1.45em}
+.faq{border-top:1px solid var(--line);max-width:48rem}.faq details{border-bottom:1px solid var(--line);padding:.3rem 0 .5rem}.faq summary{padding:.85rem 0;cursor:pointer;font-weight:700}.faq details p{color:var(--muted);padding:0 .85rem .5rem 0}footer{background:var(--dark);color:var(--paper);padding:1.7rem 0}footer .wrap{display:flex;justify-content:space-between;gap:1rem;align-items:center;flex-wrap:wrap}footer p{font-size:.9rem;color:#ded1c0} [hidden]{display:none!important}
+@media(max-width:760px){.wrap{width:calc(100% - 2rem)}.hero{min-height:33rem}.hero::after{background:linear-gradient(90deg,#201710dc,#20171055),linear-gradient(0deg,#201710a8,transparent 75%)}.heading,.strip .wrap{display:block}.quote{grid-template-columns:1fr}.gallery,.steps-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:510px){.header{min-height:4.4rem}.brand{font-size:1.75rem}nav{gap:.75rem}nav a{font-size:.83rem}nav a:first-child{display:none}.hero .wrap{padding-bottom:2.5rem}.hero img{object-position:62% center}.gallery,.steps-grid{grid-template-columns:1fr}.card img{aspect-ratio:1.5}.strip .wrap span{display:block}.heading{margin-bottom:1.1rem}.heading p:not(.label){margin-top:.45rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<a href="#conteudo" class="skip">Pular para o conteúdo</a>
+<header><div class="wrap header"><a href="#" class="brand" aria-label="Casa Âmbar">Casa <i>Âmbar</i></a><nav aria-label="Navegação principal"><a href="#galeria">Galeria</a><a href="#duvidas">Dúvidas</a><a href="#orcamento">Orçamento</a></nav></div></header>
+<main id="conteudo">
+<section class="hero">
+<img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1600&amp;auto=format&amp;fit=crop&amp;q=80" alt="Salão com mesas e iluminação quente" fetchpriority="high" width="1600" height="900">
+<div class="wrap"><p class="label">Celebrações e eventos</p><h1>Um lugar para <em>celebrar juntos.</em></h1><p>Explore referências para a sua comemoração e veja como consultar uma data com os detalhes que a equipe precisa.</p><div class="actions"><a class="button" href="#orcamento">Simular orçamento</a><a class="button ghost" href="#galeria">Ver galeria</a></div></div>
+</section>
+<div class="strip"><div class="wrap"><span><strong>Exemplo de site para eventos</strong></span><span>Casa Âmbar é uma marca fictícia. As fotos são ilustrativas.</span></div></div>
+<section class="section wrap" id="galeria">
+<div class="heading"><div><p class="label ink">Portfólio</p><h2>Veja como seu evento <em>pode ficar.</em></h2></div><p>Filtre as referências por tipo de evento e escolha um ponto de partida para o orçamento.</p></div>
+<div class="filters" role="group" aria-label="Filtrar referências"><button class="filter" type="button" data-filter="all" aria-pressed="true">Todos</button><button class="filter" type="button" data-filter="casamento" aria-pressed="false">Casamento</button><button class="filter" type="button" data-filter="festa" aria-pressed="false">Festa particular</button><button class="filter" type="button" data-filter="corporativo" aria-pressed="false">Corporativo</button></div>
+<div class="gallery" id="references">
+<article class="card" data-category="casamento"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=820&amp;auto=format&amp;fit=crop&amp;q=80" width="820" height="610" loading="lazy" alt="Referência de decoração e cerimônia de casamento"><div class="caption"><p class="label">Casamento</p><h3>Cerimônia e recepção</h3><p>Uma ideia de como apresentar o ambiente, a decoração e a montagem aos convidados.</p><a class="textlink" href="#orcamento" data-pick="Casamento">Planejar um casamento</a></div></article>
+<article class="card" data-category="festa"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=820&amp;auto=format&amp;fit=crop&amp;q=80" width="820" height="610" loading="lazy" alt="Mesa decorada com flores para comemoração"><div class="caption"><p class="label">Festa particular</p><h3>Mesa para celebrar</h3><p>Uma referência para aniversários e comemorações, com sugestões de decoração e serviço.</p><a class="textlink" href="#orcamento" data-pick="Festa particular">Planejar uma festa</a></div></article>
+<article class="card" data-category="corporativo"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=820&amp;auto=format&amp;fit=crop&amp;q=80" width="820" height="610" loading="lazy" alt="Mesas montadas para uma recepção de convidados"><div class="caption"><p class="label">Corporativo</p><h3>Recepção para equipes</h3><p>Uma ideia para mostrar as possibilidades de montagem, alimentação e recepção.</p><a class="textlink" href="#orcamento" data-pick="Evento corporativo">Planejar um encontro</a></div></article>
+</div>
+</section>
+<section class="section steps"><div class="wrap"><div class="heading"><div><p class="label ink">Como funciona</p><h2>Do primeiro olhar <em>ao orçamento.</em></h2></div></div><div class="steps-grid"><article class="step"><h3>Explore as referências</h3><p>Veja possibilidades por tipo de evento antes de entrar em contato.</p></article><article class="step"><h3>Informe os detalhes</h3><p>Escolha o tipo de evento, conte quantas pessoas vão e informe a data, se já souber.</p></article><article class="step"><h3>Confira o pedido</h3><p>Veja a mensagem que chegaria à equipe com os dados organizados para responder.</p></article></div></div></section>
+<section class="section quote wrap" id="orcamento">
+<div class="intro"><p class="label ink">Orçamento</p><h2>Conte como será <em>o seu evento.</em></h2><p>Preencha os dados pra ver como a solicitação apareceria no WhatsApp de um fornecedor.</p></div>
+<form class="form-card" id="quote-form">
+<div class="fields"><label class="full">Tipo de evento<select name="type" id="event-type" required><option value="">Selecione</option><option>Casamento</option><option>Festa particular</option><option>Evento corporativo</option><option>Outro evento</option></select></label><label>Data desejada<input type="date" name="date" id="event-date" aria-describedby="date-help"><small id="date-help">Se já souber</small></label><label>Convidados<input type="number" name="guests" min="1" max="10000" step="1" inputmode="numeric" placeholder="Ex.: 80" required></label><label class="full">O que você procura?<select name="service" required><option value="">Selecione</option><option>Espaço para eventos</option><option>Buffet</option><option>Decoração</option><option>Produção completa</option><option>Ainda estou decidindo</option></select></label></div>
+<div class="actions"><button class="button" type="submit">Ver mensagem de orçamento</button></div>
+<p class="note">A simulação acontece nesta página. Nenhum dado ou mensagem é enviado.</p>
+<div id="preview" class="preview" hidden><strong>Prévia da mensagem</strong><p id="message" tabindex="-1"></p><div class="actions"><button class="button" id="copy" type="button">Copiar mensagem</button><span class="note copy-status" id="copy-status" role="status"></span></div></div>
+</form></section>
+<section class="section wrap" id="duvidas"><div class="heading"><div><p class="label ink">Perguntas frequentes</p><h2>Antes de <em>pedir orçamento.</em></h2></div></div><div class="faq">
+<details><summary>Preciso já ter uma data definida?</summary><p>Você pode simular o pedido sem uma data e informar que ainda está decidindo.</p></details>
+<details><summary>Posso pedir só um serviço?</summary><p>Sim. Na simulação, você pode escolher espaço, buffet, decoração ou produção completa.</p></details>
+<details><summary>A solicitação gera uma reserva?</summary><p>Esta página é uma demonstração. Em um site real, a equipe confirma disponibilidade, itens inclusos e condições de reserva.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap"><a href="#" class="brand">Casa <i>Âmbar</i></a><p>Projeto demonstrativo para fornecedores de eventos.</p></div></footer>
+<script>
+const form = document.getElementById('quote-form');
+const type = document.getElementById('event-type');
+const date = document.getElementById('event-date');
+const preview = document.getElementById('preview');
+const message = document.getElementById('message');
+const copyStatus = document.getElementById('copy-status');
+const filterButtons = [...document.querySelectorAll('[data-filter]')];
+const cards = [...document.querySelectorAll('[data-category]')];
+
+for (const button of filterButtons) {
+  button.addEventListener('click', () => {
+    const selected = button.dataset.filter;
+    for (const option of filterButtons) option.setAttribute('aria-pressed', String(option === button));
+    for (const card of cards) card.hidden = selected !== 'all' && card.dataset.category !== selected;
+  });
+}
+for (const link of document.querySelectorAll('[data-pick]')) {
+  link.addEventListener('click', () => {
+    type.value = link.dataset.pick;
+    preview.hidden = true;
+    copyStatus.textContent = '';
+  });
+}
+const now = new Date();
+const today = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, '0'), String(now.getDate()).padStart(2, '0')].join('-');
+date.min = today;
+form.addEventListener('input', () => {
+  preview.hidden = true;
+  copyStatus.textContent = '';
+});
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  const values = new FormData(form);
+  const eventDate = values.get('date');
+  const formattedDate = eventDate ? eventDate.split('-').reverse().join('/') : 'Ainda estou decidindo';
+  message.textContent = [
+    'Olá! Gostaria de consultar um orçamento para meu evento.',
+    'Tipo de evento: ' + values.get('type'),
+    'Data: ' + formattedDate,
+    'Número de convidados: ' + values.get('guests'),
+    'Serviço: ' + values.get('service')
+  ].join('\n');
+  preview.hidden = false;
+  copyStatus.textContent = '';
+  message.focus();
+});
+document.getElementById('copy').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(message.textContent);
+    copyStatus.textContent = 'Mensagem copiada.';
+  } catch {
+    const range = document.createRange();
+    range.selectNodeContents(message);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    copyStatus.textContent = 'Texto selecionado. Copie pelo menu do seu aparelho.';
+  }
+});
+</script>
+</body>
+</html>
